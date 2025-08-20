@@ -1,0 +1,17 @@
+
+body {
+  background: #f6b4b4; 
+  
+}
+
+.cart-box {
+width: 500px;
+  margin: auto;
+}
+
+.cart-box img {
+  border-radius: 8px;
+}
+
+
+

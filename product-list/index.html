@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- link cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+   <!--link js  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<!-- link icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<!-- link css -->
+ <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg ">
+  <div class="container">
+    <a class="navbar-brand border p-2 bg-warning rounded-4 border-dark" href="#">Moco Pastry</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">about</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            shop
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Chocolate cake</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">coco Pastry</a></li>
+            
+            <li><a class="dropdown-item" href="#">assorted</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">my order</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-dark w-50" type="submit">
+           <i class="fa-solid fa-cart-shopping"></i>
+            cart
+            <span class="badge text-bg-dark rounded-circle">0</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+  <!-- Title -->
+   
+  <div class="text-center mt-4">
+    <div>
+      <h2>moco-coco</h2> <p><i class="location"><i class="fa-solid fa-location-dot text-warning"></i></i> ittonam, Kerala</p></div>
+    
+    
+  </div>
+ 
+  <!-- Products Grid -->
+  <div class="container-fluid p-5 ">
+    <div class="row g-4">
+      <div class="col-md-3 col-sm-6 g-5">
+        <div class="product-card1 g-5">
+          <img src="img/badu.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Glazed Donuts</h5>
+            <p>₹120</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 g-5">
+        <div class="product-card2 g-5">
+          <img src="img/chava.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Strawberry and Chocolate Crepes</h5>
+            <p>₹350</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/ittonam.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Flasky Strawberry</h5>
+            <p>₹150</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/liber.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Chocolate cake</h5>
+            <p>₹180</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/libu.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>pumpkin pie</h5>
+            <p>₹200</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/mchi.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Weet-Bix baked cheesecake</h5>
+            <p>₹230</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/vipi.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Chocolate Croissant</h5>
+            <p>₹80</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="img/mele.jpg" alt="Pastry">
+          <div class="product-info">
+            <h5>Bomboloni</h5>
+            <p>₹280</p>
+            <button class="btn btn-dark w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

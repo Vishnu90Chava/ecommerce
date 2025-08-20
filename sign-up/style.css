@@ -1,0 +1,60 @@
+
+body{
+    height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+ background-image:url(img/okok.jpg) ;
+    background-size:cover;
+}
+.container{
+    height: 550px;
+    width: 400px;
+    background-color: rgba(3, 3, 3, 0.288);
+    
+    border-radius: 5%;
+    text-align: center;
+    padding: 10px;
+
+    
+}
+.aa{
+    color: rgba(108, 108, 109, 0.359);
+}
+.btn{
+    position: relative;
+    right: 0;
+    width: 50%;
+}
+
+.dd{
+    position: relative;
+    right: 40%
+}    
+.cc{
+     position: relative;
+    right: 45%
+}
+.bb{
+     position: relative;
+    right: 10%
+}
+.ff{
+    width: 80%;
+    position: relative;
+    left: 10%;
+   
+}
+.gg{
+    position: relative;
+    left: 30%;
+    top: 2%;
+}
+.hh{
+    position: relative;
+    top: 30%;
+}
+.ii{
+    position: relative;
+    right: 30%
+}
